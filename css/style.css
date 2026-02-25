@@ -1,0 +1,86 @@
+body{
+    background-color: #0B0B22;
+    font-family: sans-serif;
+}
+.name{
+    color: white;
+    margin-left: 200px;
+}
+.nav-list{
+    color: rgb(167, 164, 164);
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    list-style-type: none;
+    margin-top: -37px;
+    margin-right: 70px;
+}
+.button{
+    width: 110px;
+    height: 40px;
+    background-color: #FFFFFF1A;
+    color: white;
+    text-align: center;
+    line-height: 35px;
+    text-decoration: none;
+   margin-left: 900px;
+   margin-top: -45px;
+   border-radius: 3px;
+}
+
+main{
+    text-align: center;
+}
+.sub-heading{
+    color: #16FCD2;
+    display: flex;
+    justify-content: center;
+    font-weight: 100;
+    margin-top: 170px;
+}
+.heading{
+    color: white;
+    display: block;
+    text-align: center;
+}
+.info{
+    color: #FFFFFF99;
+}
+.btn-left, .btn-right{
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+.btn-left{
+    background-color: #6016FC;
+}
+.btn-right{
+    background-color: #FFFFFF1A;
+}
+
+article{
+    display: flex;
+    justify-content: center;
+    margin-top: 70px;
+    gap: 15px;
+    color: white;
+}
+.block{
+    width: 260px;
+    height: 220px;
+    background-color: #FFFFFF0D;
+    padding-left: 30px;
+    padding-top: 30px;
+    border-radius: 3px;
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
